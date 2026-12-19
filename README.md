@@ -1,170 +1,86 @@
 # myShoppy
 
-myShoppy is a mobile-first e-commerce application developed using React Native and Expo. The application allows users to browse household products, search and filter products, view product details, manage a shopping cart, and complete a simple checkout process.
-
-The project was developed as part of an application development on clean UI, reusable components, modular architecture, and state management.
-
----
+A mobile e-commerce application built with **React Native, Expo, and TypeScript**. It demonstrates product discovery, REST API integration, shared cart state, and a complete shopping flow.
 
 ## Features
 
-- Product catalog
-- Featured categories
-- Category browsing
-- Product search with live suggestions
-- Product filtering
-- Product details screen
-- Shopping cart
-- Quantity management
-- Remove items from cart
-- Checkout flow
-- Order confirmation
-- Form validation
-- Responsive mobile interface
-- Loading and empty state handling
+- Browse products and featured categories
+- Search products and filter by category
+- View product details
+- Add products to the cart
+- Update quantities and remove cart items
+- View cart totals and proceed through checkout
+- Validate checkout form fields
+- Display an order confirmation screen
+- Handle loading, empty, and responsive UI states
 
----
+## Tech Stack
 
-## Technology Stack
+| Technology | Purpose |
+|---|---|
+| React Native + Expo | Cross-platform mobile application |
+| TypeScript | Typed application code |
+| React Navigation | Screen navigation |
+| Context API | Shared shopping-cart state |
+| Axios | HTTP requests |
+| DummyJSON | Product and category data |
 
-- React Native
-- Expo SDK 54
-- TypeScript
-- React Navigation
-- Context API
-- Axios
-- DummyJSON API
+## Architecture
 
----
+The application separates screens, reusable UI, navigation, API services, shared state, types, and utility code.
 
-## Project Structure
-
-```
-src
-│
-├── components
-├── context
-├── data
-├── navigation
-├── screens
-├── services
-├── styles
-├── types
-└── utils
+```text
+src/
+├── components/   # Reusable UI components
+├── context/      # Shared application state
+├── data/         # Static or supporting data
+├── navigation/   # Navigation configuration
+├── screens/      # Application screens
+├── services/     # API integration
+├── styles/       # Shared styles
+├── types/        # TypeScript types
+└── utils/        # Helper functions
 ```
 
----
+## Getting Started
 
-## Installation
+### Prerequisites
 
-### Clone Repository
+- Node.js and npm
+- Expo Go for device testing, or an Android development environment for a native build
+
+### Install and run
 
 ```bash
-git clone <repository-url>
-```
-
-### Navigate
-
-```bash
-cd myShoppy
-```
-
-### Install Dependencies
-
-```bash
+git clone https://github.com/Dharshith77/myShoppyApp.git
+cd myShoppyApp
 npm install
-```
-
-### Start Development Server
-
-```bash
 npx expo start
 ```
 
-### Android
-
-```bash
-npx expo run:android
-```
-
-or
-
-```bash
-eas build -p android --profile preview
-```
-
----
-
-## Application Flow
-
-```
-Home
-   │
-   ├── Featured Categories
-   │
-   ├── Search Products
-   │
-   ▼
-Products
-   │
-   ▼
-Product Details
-   │
-   ▼
-Add To Cart
-   │
-   ▼
-Cart
-   │
-   ▼
-Checkout
-   │
-   ▼
-Order Success
-```
-
----
+Follow the Expo CLI instructions to open the app on a device or emulator.
 
 ## API
 
-Product information is retrieved from the DummyJSON API.
+Product data is retrieved from the [DummyJSON API](https://dummyjson.com/). The app uses product, category, and search endpoints to populate the shopping experience.
 
-https://dummyjson.com
+## Application Flow
 
-The application fetches
+```text
+Home → Browse / Search → Product Details
+     → Add to Cart → Cart → Checkout → Order Success
+```
 
-- Products
-- Categories
-- Search results
+## What This Project Demonstrates
 
----
-
-## Validation
-
-The application validates
-
-- Required fields
-- Phone number
-- Pincode
-- Quantity updates
-- Empty cart
-- Empty search
-- Invalid checkout fields
-
----
-
-## Future Enhancements
-
-- User Authentication
-- Order History
-- Inventory Management
-- Payment Gateway
-- Wishlist
-- Push Notifications
-- Product Reviews
-
----
+- Integrating REST APIs into a React Native application
+- Managing shared state with React Context
+- Passing typed data between screens
+- Building reusable components and organizing a modular codebase
+- Implementing a multi-screen shopping flow
 
 ## Author
 
-Developed by Dharshith Erra.
+**Dharshith Erra**
+
+[GitHub](https://github.com/Dharshith77) · [LinkedIn](https://www.linkedin.com/in/dharshith-erra/) · [Portfolio](https://dharshith--portfolio.vercel.app)
